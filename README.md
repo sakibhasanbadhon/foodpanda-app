@@ -23,7 +23,7 @@ This repository contains solutions for two tasks:
 1. Clone both repositories
 2. Run `composer install` in each
 3. Configure database in `.env`
-4. Run `php artisan migrate`
+4. Run `php artisan migrate:fresh --seed`
 5. Run `php artisan serve --port=8001`
 
 ## Credentials
